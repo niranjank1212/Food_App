@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+  <display-name>LuXBite Food Delivery App</display-name>
+  <welcome-file-list><welcome-file>LoginServlet</welcome-file></welcome-file-list>
+
+  <servlet><servlet-name>LoginServlet</servlet-name><servlet-class>com.app.MAIN.LoginServlet</servlet-class></servlet>
+  <servlet-mapping><servlet-name>LoginServlet</servlet-name><url-pattern>/LoginServlet</url-pattern></servlet-mapping>
+
+  <servlet><servlet-name>RegisterServlet</servlet-name><servlet-class>com.app.MAIN.RegisterServlet</servlet-class></servlet>
+  <servlet-mapping><servlet-name>RegisterServlet</servlet-name><url-pattern>/RegisterServlet</url-pattern></servlet-mapping>
+
+  <servlet><servlet-name>LogoutServlet</servlet-name><servlet-class>com.app.MAIN.LogoutServlet</servlet-class></servlet>
+  <servlet-mapping><servlet-name>LogoutServlet</servlet-name><url-pattern>/LogoutServlet</url-pattern></servlet-mapping>
+
+  <servlet><servlet-name>RestaurantServlet</servlet-name><servlet-class>com.app.MAIN.RestaurantServlet</servlet-class></servlet>
+  <servlet-mapping><servlet-name>RestaurantServlet</servlet-name><url-pattern>/RestaurantServlet</url-pattern></servlet-mapping>
+
+  <servlet><servlet-name>MenuServlet</servlet-name><servlet-class>com.app.MAIN.MenuServlet</servlet-class></servlet>
+  <servlet-mapping><servlet-name>MenuServlet</servlet-name><url-pattern>/MenuServlet</url-pattern></servlet-mapping>
+
+  <servlet><servlet-name>CartServlet</servlet-name><servlet-class>com.app.MAIN.CartServlet</servlet-class></servlet>
+  <servlet-mapping><servlet-name>CartServlet</servlet-name><url-pattern>/CartServlet</url-pattern></servlet-mapping>
+
+  <servlet><servlet-name>OrderServlet</servlet-name><servlet-class>com.app.MAIN.OrderServlet</servlet-class></servlet>
+  <servlet-mapping><servlet-name>OrderServlet</servlet-name><url-pattern>/OrderServlet</url-pattern></servlet-mapping>
+
+  <servlet><servlet-name>PaymentServlet</servlet-name><servlet-class>com.app.MAIN.PaymentServlet</servlet-class></servlet>
+  <servlet-mapping><servlet-name>PaymentServlet</servlet-name><url-pattern>/PaymentServlet</url-pattern></servlet-mapping>
+
+  <servlet><servlet-name>ReviewServlet</servlet-name><servlet-class>com.app.MAIN.ReviewServlet</servlet-class></servlet>
+  <servlet-mapping><servlet-name>ReviewServlet</servlet-name><url-pattern>/ReviewServlet</url-pattern></servlet-mapping>
+
+  <servlet><servlet-name>ProfileServlet</servlet-name><servlet-class>com.app.MAIN.ProfileServlet</servlet-class></servlet>
+  <servlet-mapping><servlet-name>ProfileServlet</servlet-name><url-pattern>/ProfileServlet</url-pattern></servlet-mapping>
+
+  <servlet><servlet-name>AdminServlet</servlet-name><servlet-class>com.app.MAIN.AdminServlet</servlet-class></servlet>
+  <servlet-mapping><servlet-name>AdminServlet</servlet-name><url-pattern>/AdminServlet</url-pattern></servlet-mapping>
+
+  <session-config><session-timeout>30</session-timeout></session-config>
+</web-app>
